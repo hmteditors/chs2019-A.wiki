@@ -3,7 +3,7 @@
 - `cd ~/Desktop/hmt-work` 
 - `docker restart hmt` 
 - `docker exec -ti hmt /bin/bash`
-- `cd chs2019-B`
+- `cd chs2019-A`
 
 # Re-Do Your Docker Setup From Scratch
 
@@ -12,7 +12,7 @@
 - `docker rm 985d7f61ebdb` (Remove a container; do this for all containers listed.)
 - `cd ~/Desktop/hmt-work`
 - `docker run -ti --name hmt -v $(pwd):/workspace neelsmith/hmteditor`
-- `cd chs2019-B`
+- `cd chs2019-A`
 
 # Get Out of a Docker
 
