@@ -20,8 +20,8 @@ line with the marker
 
 ---
 
-
->It did not escape the notice of warlike Menelaos, the son of Atreus, / that Patroclus had been overpowered by the Trojans in battle.
+οὐδ' ἔλαθ' Ἀτρέος ὑιὸν ἀρηΐφιλον Μενέλαον Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι
+>It did not escape the notice of warlike Menelaos, the son of Atreus, / that Patroclus had been overpowered by the Trojans in battle
 
 ---
 
