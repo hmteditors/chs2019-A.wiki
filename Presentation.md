@@ -1,6 +1,18 @@
-•	provide context  Victoria 
+	provide context  Victoria 
+
+---
+
+
 •	line with the marker 
+
+---
+
+
 •	translation of that line and the next one/context Victoria
+
+---
+
+
 •	link to the folio  present the scholion in both the manuscripts 
 •	transcription of the scholion and translation Both
 •	explain the scholion Lisa
