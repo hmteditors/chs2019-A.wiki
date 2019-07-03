@@ -21,7 +21,7 @@ line with the marker
 ---
 
 
->translation of that line and the next one/context Victoria
+>It did not escape the notice of warlike Menelaos, the son of Atreus, / that Patroclus had been overpowered by the Trojans in battle.
 
 ---
 
