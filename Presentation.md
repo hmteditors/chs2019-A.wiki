@@ -15,6 +15,7 @@ Lisa, Victoria
 Iliad 17.1
 
 ![17.1](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.5076,0.5666,0.2995,0.03895&wID=5000&CVT=JPEG)
+![17.1-2](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.5357,0.5637,0.2673,0.05300&wID=5000&CVT=JPEG)
 
 
 
