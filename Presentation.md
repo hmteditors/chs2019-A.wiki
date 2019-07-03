@@ -23,7 +23,14 @@ line with the marker
 ---
 
 
-•	link to the folio  present the scholion in both the manuscripts 
+link to the folio  present the scholion in both the manuscripts 
+
+- [Venetus B 230v-231r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_230v_231r)
+- [Upsilon 1.1]()
+
+
+
+---
 •	transcription of the scholion and translation Both
 •	explain the scholion Lisa
 •	comparing the scholia: hektori/hektora difference, plus explain the difference Both
