@@ -4,10 +4,10 @@ Lisa, Victoria
 
 ---
 
--Patroclus dons Achilles' armor and leads the Myrmidons into battle
--Patroclus is very badly wounded
--Hector delivers the final blow
--Hector takes the armor and then chases after Automedon, who is driving Achilles' horses
+- Patroclus dons Achilles' armor and leads the Myrmidons into battle
+- Patroclus is very badly wounded
+- Hector delivers the final blow
+- Hector takes the armor and then chases after Automedon, who is driving Achilles' horses
 
 ---
 
