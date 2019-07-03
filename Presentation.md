@@ -18,7 +18,7 @@ line with the marker
 ---
 
 
-•	translation of that line and the next one/context Victoria
+>translation of that line and the next one/context Victoria
 
 ---
 
