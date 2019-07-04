@@ -9,6 +9,8 @@ written out transcription of scholion from VB and Y
 differences are up and uf and Hektori and Hektora. Otherwise the same
 ---
 outline of arguments made in the scholion
+rises before his brother = book 10 reference. Ag goes out looking for the other leaders, but Men. is already awake
+helping odysseus thing is a reference back to book 11 when odysseus was struggling in battle. Men. brought Ajax to come and help him out.
 ---
 differences between hektori and hektora (ASK QUESTIONS TO UNDERSTAND IT MORE)
 ---
