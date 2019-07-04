@@ -46,6 +46,15 @@ link to the folio  present the scholion in both the manuscripts
 
 ---
 
+Upsilon 1.1
+!(huf)[http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.8562,0.4699,0.02200,0.02373&wID=5000&CVT=JPEG]
+![Hektora](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.9326,0.6583,0.03443,0.02249&wID=5000&CVT=JPEG)
+
+Venetus B
+!(hup)[http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8391,0.4238,0.01822,0.01703&wID=5000&CVT=JPEG]
+!(Hektori)[http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8762,0.5896,0.03040,0.02429&wID=5000&CVT=JPEG]
+---
+
 **Upsilon 1.1**
 
 εὖ Πατρόκλου πεσόντος. πρῶτος αἰσθάνεται Μενέλαος~ φησι γάρ~ ὃς κεῖτ᾽ ἐμῆς εἵνεκ᾽ ἐνθάδε τιμῆς~ καὶ ὅτι ὁμότροποι~ ἄμφω γὰρ ἤπιοι~ ὁδὲ Μενέλαος οὐ μόνον πρὸς τοὺς ὑφ᾽ αὑτὸν πρᾶος ἦν. ἀλλ᾽ ἤδη καὶ πρὸς τοὺς πολεμίους~ ἢ ὅτι καὶ περὶ πάντας σπουδαῖος ὁρᾶται~ ὃς καὶ Ὀδυσσέως καταπονουμένου, ἄγων ἧκεν. καὶ τοῦ ἀδελφοῦ προανέστη~  ἢ προθυμότερον σύμμαχον ἑαυτῷ ποιῶν~ ὃν νῦν οὐκ ἔδει ὑπείκειν Ἕκτορα
