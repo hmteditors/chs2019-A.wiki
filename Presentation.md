@@ -1,4 +1,4 @@
-# It is Good that...
+# It Is Good That...
 
 Lisa, Victoria
 
@@ -57,7 +57,7 @@ Main arguments of the Scholion
 
 **Upsilon 1.1**
 
-εὖ Πατρόκλου πεσόντος. πρῶτος αἰσθάνεται Μενέλαος~ φησι γάρ~ ὃς κεῖτ᾽ ἐμῆς εἵνεκ᾽ ἐνθάδε τιμῆς~ καὶ ὅτι ὁμότροποι~ ἄμφω γὰρ ἤπιοι~ ὁδὲ Μενέλαος οὐ μόνον πρὸς τοὺς ὑφ᾽ αὑτὸν πρᾶος ἦν. ἀλλ᾽ ἤδη καὶ πρὸς τοὺς πολεμίους~ ἢ ὅτι καὶ περὶ πάντας σπουδαῖος ὁρᾶται~ ὃς καὶ Ὀδυσσέως καταπονουμένου, ἄγων ἧκεν. καὶ τοῦ ἀδελφοῦ προανέστη~  ἢ προθυμότερον σύμμαχον ἑαυτῷ ποιῶν~ ὃν νῦν οὐκ ἔδει ὑπείκειν Ἕκτορα
+εὖ Πατρόκλου πεσόντος. πρῶτος αἰσθάνεται Μενέλαος~ φησι γάρ~ ὃς κεῖτ᾽ ἐμῆς εἵνεκ᾽ ἐνθάδε τιμῆς~ καὶ ὅτι ὁμότροποι~ ἄμφω γὰρ ἤπιοι~ ὁ δὲ Μενέλαος οὐ μόνον πρὸς τοὺς ὑφ᾽ αὑτὸν πρᾶος ἦν. ἀλλ᾽ ἤδη καὶ πρὸς τοὺς πολεμίους~ ἢ ὅτι καὶ περὶ πάντας σπουδαῖος ὁρᾶται~ ὃς καὶ Ὀδυσσέως καταπονουμένου, ἄγων ἧκεν. καὶ τοῦ ἀδελφοῦ προανέστη~  ἢ προθυμότερον σύμμαχον ἑαυτῷ ποιῶν~ ὃν νῦν οὐκ ἔδει ὑπείκειν Ἕκτορα
 
 >It is good that when Patroclus fell, Menelaos notices first; for he says that "he lies here because of my honor" and because they have similar characters, for both are gentle; and Menelaos is gentle not only to his allies, but also to his enemies; or because he saw through all the fighting; and while Odysseus was struggling in battle, he came leading Ajax. And he rose before his brother; or because he made Achilles a more eager ally for himself, and in any case the others are wounded with the exception of Ajax, now it was not necessary for him to withdraw from Hector.
 
@@ -86,7 +86,7 @@ Venetus B
 
 Πατρόκλου πεσόντος πρὼτος αἰσθεται Μενέλαος φησὶ γὰρ ὃς κεῖται ἐμῆς ἔνεκ’ ἐνθάδε τιμῆς . καὶ ὅτι ὁμότροποι ἄμφω γὰρ ἥπιοι οἱδε Μενέλαος , οὐ μόνον προς τοὺς ἀρχόμενους ήπιος ἦν , ἀλλ’ ήδη καὶ προς τὸυς πολεμίους ὥστε Ἄδραστον ζωγρήσας σὼζειν ἐβούλετο ἢ ὅτι καὶ περ περι παντ παντα σπουδαῖος ὁρᾶται . δεόντως τον Μενέλαον εντῳ νῦν παρεισήγαγε καιρῷ , βοηθοῦντα καὶ ἀγωνιζόμενον . μάλιστα μεν δ α τὸ τετρῶσθαι τοὺς αριστεῖς. ἔπειτα δὲ καὶ δίκαιον ἡγεῖτο τὸυς δι αυτων τελευτήσαντας μὴ κατ καταλιπεῖν, ἀλλα βοηθεῖν παντὶ σθένει ⁑
 
-After Patroclus had fallen, Menelaos was the first to notice this. For he says that "he lies here because of my honor" and because they have similar characters, for both are gentle. Menelaos was not only gentle to the ones he commands, but also to his enemies, similar to the way he wanted to keep Adrastos alive, saving his life. Or because he was seen as excellent, in every way. It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
+>After Patroclus had fallen, Menelaos was the first to notice this. For he says that "he lies here because of my honor" and because they have similar characters, for both are gentle. Menelaos was not only gentle to the ones he commands, but also to his enemies, similar to the way he wanted to keep Adrastos alive, saving his life. Or because he was seen as excellent, in every way. It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
 
 
 ---
