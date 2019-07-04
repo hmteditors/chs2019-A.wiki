@@ -23,7 +23,7 @@ transcription of VA p. 2
 translation
 ---
 do the scribes have similar interests in this case?
-we answer:
+we answer: ask prof. smith
 ask the audience for suggestions
 ---
 where do we go from here?
