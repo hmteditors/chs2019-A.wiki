@@ -46,13 +46,8 @@ link to the folio  present the scholion in both the manuscripts
 
 ---
 
-Upsilon 1.1
-![huf](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.8562,0.4699,0.02200,0.02373&wID=5000&CVT=JPEG)
-![Hektora](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.9326,0.6583,0.03443,0.02249&wID=5000&CVT=JPEG)
+explain the scholion Lisa
 
-Venetus B
-![hup](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8391,0.4238,0.01822,0.01703&wID=5000&CVT=JPEG)
-![Hektori](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8762,0.5896,0.03040,0.02429&wID=5000&CVT=JPEG)
 ---
 
 **Upsilon 1.1**
@@ -68,8 +63,23 @@ Venetus B
 dative vs accusative
 
 ---
-•	explain the scholion Lisa
-•	comparing the scholia: hektori/hektora difference, plus explain the difference Both
+
+Upsilon 1.1
+![huf](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.8562,0.4699,0.02200,0.02373&wID=5000&CVT=JPEG)
+![Hektora](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.9326,0.6583,0.03443,0.02249&wID=5000&CVT=JPEG)
+
+Venetus B
+![hup](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8391,0.4238,0.01822,0.01703&wID=5000&CVT=JPEG)
+![Hektori](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.8762,0.5896,0.03040,0.02429&wID=5000&CVT=JPEG)
+
+---
+
+Πατρόκλου πεσόντος πρὼτος αἰσθεται Μενέλαος φησὶ γὰρ ὃς κεῖται ἐμῆς ἔνεκ’ ἐνθάδε τιμῆς . καὶ ὅτι ὁμότροποι ἄμφω γὰρ ἥπιοι οἱδε Μενέλαος , οὐ μόνον προς τοὺς ἀρχόμενους ήπιος ἦν , ἀλλ’ ήδη καὶ προς τὸυς πολεμίους ὥστε Ἄδραστον ζωγρήσας σὼζειν ἐβούλετο ἢ ὅτι καὶ περ περι παντ παντα σπουδαῖος ὁρᾶται . δεόντως τον Μενέλαον εντῳ νῦν παρεισήγαγε καιρῷ , βοηθοῦντα καὶ ἀγωνιζόμενον . μάλιστα μεν δ α τὸ τετρῶσθαι τοὺς αριστεῖς. ἔπειτα δὲ καὶ δίκαιον ἡγεῖτο τὸυς δι αυτων τελευτήσαντας μὴ κατ καταλιπεῖν, ἀλλα βοηθεῖν παντὶ σθένει ⁑
+
+After Patroklos had fallen, Menelaos was the first to notice this. He [the poet?] says this because he lies there because of my honour. And because both are of similar character because they are gentle. Menelaos was not only gentle to the ones he commands, but also to his enemies, similar to the way he wanted to keep Adrastos alive, saving his life. Or because he was seen as excellent, in every way. It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
+
+
+---
 •	comparing the scholia of Y and Ven. B to Ven. A  link to the folio of Ven. A
 •	provide translation of the scholion in Ven. A (if it’s different) Lisa
 •	do the scribes have the same interests in this specific case? Both
