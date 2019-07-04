@@ -57,9 +57,9 @@ Main arguments of the Scholion
 
 **Upsilon 1.1**
 
-εὖ Πατρόκλου πεσόντος. πρῶτος αἰσθάνεται Μενέλαος~ φησι γάρ~ ὃς κεῖτ᾽ ἐμῆς εἵνεκ᾽ ἐνθάδε τιμῆς~ καὶ ὅτι ὁμότροποι~ ἄμφω γὰρ ἤπιοι~ ὁ δὲ Μενέλαος οὐ μόνον πρὸς τοὺς ὑφ᾽ αὑτὸν πρᾶος ἦν. ἀλλ᾽ ἤδη καὶ πρὸς τοὺς πολεμίους~ ἢ ὅτι καὶ περὶ πάντας σπουδαῖος ὁρᾶται~ ὃς καὶ Ὀδυσσέως καταπονουμένου, ἄγων ἧκεν. καὶ τοῦ ἀδελφοῦ προανέστη~  ἢ προθυμότερον σύμμαχον ἑαυτῷ ποιῶν~ ὃν νῦν οὐκ ἔδει ὑπείκειν Ἕκτορα
+εὖ Πατρόκλου πεσόντος. πρῶτος αἰσθάνεται Μενέλαος~ φησι γάρ~ ὃς κεῖτ᾽ ἐμῆς εἵνεκ᾽ ἐνθάδε τιμῆς~ καὶ ὅτι ὁμότροποι~ ἄμφω γὰρ ἤπιοι~ ὁδὲ Μενέλαος οὐ μόνον πρὸς τοὺς ὑφ᾽ αὑτὸν πρᾶος ἦν. ἀλλ᾽ ἤδη καὶ πρὸς τοὺς πολεμίους~ ἢ ὅτι καὶ περὶ πάντας σπουδαῖος ὁρᾶται~ ὃς καὶ Ὀδυσσέως καταπονουμένου, ἄγων ἧκεν Αἴαντα. καὶ τοῦ ἀδελφοῦ προανέστη~  ἢ προθυμότερον σύμμαχον ἑαυτῷ ποιῶν Ἀχιλλέα~ ἄλλως τε οἱ ἄλλοι τραυματίαι εἰσὶ πλὴν Αἴαντος~ ὃν νῦν οὐκ ἔδει ὑπείκειν Ἕκτορα
 
->It is good that when Patroclus fell, Menelaos notices first; for he says that "he lies here because of my honor" and because they have similar characters, for both are gentle; and Menelaos is gentle not only to his allies, but also to his enemies; or because he saw through all the fighting; and while Odysseus was struggling in battle, he came leading Ajax. And he rose before his brother; or because he made Achilles a more eager ally for himself, and in any case the others are wounded with the exception of Ajax, now it was not necessary for him to withdraw from Hector.
+>It is good that when Patroclus fell, Menelaos notices first; for he says that "he lies here because of my honor" and because they have similar characters, for both are gentle; and Menelaos is gentle not only to his allies, but also to his enemies; or because he is seen as a leader peri pantas?; and while Odysseus was struggling in battle, he came and brought Ajax. And he rose before his brother?; or because he made Achilles a more eager ally for himself, and in any case the others are wounded with the exception of Ajax, now it was not necessary for him to withdraw from Hector.
 
 ---
 
