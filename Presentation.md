@@ -15,19 +15,20 @@ Lisa, Victoria
 Iliad 17.1
 
 ![17.1](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_223v_224r.tif&RGN=0.5076,0.5666,0.2995,0.03895&wID=5000&CVT=JPEG)
+[Upsilon 1.1 223v-224r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_223v_224r)
 ![17.1-2](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.5357,0.5637,0.2673,0.05300&wID=5000&CVT=JPEG)
+[Venetus B 230v-231r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_230v_231r)
 
 
 ---
 
-οὐδ' ἔλαθ' Ἀτρέος ὑιὸν ἀρηΐφιλον Μενέλαον Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι / Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι
+οὐδ' ἔλαθ' Ἀτρέος ὑιὸν ἀρηΐφιλον Μενέλαον / Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι
 
 >It did not escape the notice of warlike Menelaos, the son of Atreus, / that Patroclus had been overpowered by the Trojans in battle
 
 ---
 
 
-link to the folio ➜ present the scholion in both the manuscripts
 
 - [Venetus B 230v-231r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_230v_231r)
 - [Upsilon 1.1 223v-224r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_223v_224r)
@@ -87,7 +88,7 @@ Venetus B
 
 
 ---
-
+[Venetus A 223v-224r](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vaimg.2017a:VA223VN_0725@0.223,0.1202,0.663,0.0533)
 Πατρόκλου πεσόντος πρὼτος αἰσθεται Μενέλαος φησὶ γὰρ ὃς κεῖται ἐμῆς ἔνεκ’ ἐνθάδε τιμῆς . καὶ ὅτι ὁμότροποι ἄμφω γὰρ ἥπιοι οἱδε Μενέλαος , οὐ μόνον προς τοὺς ἀρχόμενους ήπιος ἦν , ἀλλ’ ήδη καὶ προς τὸυς πολεμίους <span style="color:green">ὥστε Ἄδραστον ζωγρήσας σὼζειν ἐβούλετο</span> ἢ ὅτι καὶ περ περι παντ παντα σπουδαῖος ὁρᾶται .
 
 
@@ -102,12 +103,14 @@ Venetus B
 ---
 
 
-> It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
+> He [the poet] necessarily introduced Menelaos at this critical moment as someone who is helpful and who participates in the competition. Mostly so because the leaders were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those around the one who had died and that he does not leave them behind, but helps them with all his strength.
 
 
 ---
 
-•	comparing the scholia of Y and Ven. B to Ven. A  link to the folio of Ven. A
-•	provide translation of the scholion in Ven. A (if it’s different) Lisa
-•	do the scribes have the same interests in this specific case? Both
-•	maybe compare to other manuscripts?
+Do the scribes have the same interests in this specific case?
+
+---
+
+Where do we go from here?
+
