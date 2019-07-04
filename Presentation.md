@@ -18,7 +18,6 @@ Iliad 17.1
 ![17.1-2](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_230v_231r.tif&RGN=0.5357,0.5637,0.2673,0.05300&wID=5000&CVT=JPEG)
 
 
-
 ---
 
 οὐδ' ἔλαθ' Ἀτρέος ὑιὸν ἀρηΐφιλον Μενέλαον Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι / Πάτροκλος Τρώεσσι δαμείς ἐν δηϊοτῆτι
@@ -76,7 +75,7 @@ Venetus B
 
 Πατρόκλου πεσόντος πρὼτος αἰσθεται Μενέλαος φησὶ γὰρ ὃς κεῖται ἐμῆς ἔνεκ’ ἐνθάδε τιμῆς . καὶ ὅτι ὁμότροποι ἄμφω γὰρ ἥπιοι οἱδε Μενέλαος , οὐ μόνον προς τοὺς ἀρχόμενους ήπιος ἦν , ἀλλ’ ήδη καὶ προς τὸυς πολεμίους ὥστε Ἄδραστον ζωγρήσας σὼζειν ἐβούλετο ἢ ὅτι καὶ περ περι παντ παντα σπουδαῖος ὁρᾶται . δεόντως τον Μενέλαον εντῳ νῦν παρεισήγαγε καιρῷ , βοηθοῦντα καὶ ἀγωνιζόμενον . μάλιστα μεν δ α τὸ τετρῶσθαι τοὺς αριστεῖς. ἔπειτα δὲ καὶ δίκαιον ἡγεῖτο τὸυς δι αυτων τελευτήσαντας μὴ κατ καταλιπεῖν, ἀλλα βοηθεῖν παντὶ σθένει ⁑
 
-After Patroklos had fallen, Menelaos was the first to notice this. He [the poet?] says this because he lies there because of my honour. And because both are of similar character because they are gentle. Menelaos was not only gentle to the ones he commands, but also to his enemies, similar to the way he wanted to keep Adrastos alive, saving his life. Or because he was seen as excellent, in every way. It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
+After Patroclus had fallen, Menelaos was the first to notice this. He [the poet?] says this because he lies there because of my honour. And because both are of similar character because they are gentle. Menelaos was not only gentle to the ones he commands, but also to his enemies, similar to the way he wanted to keep Adrastos alive, saving his life. Or because he was seen as excellent, in every way. It is necessary that he [the poet] introduces Menelaos at this crucial moment, who is helpful and participates in the competition. Mostly so because the greatest were wounded. Moreover, he [the poet] thinks that it is right that he comes to the side of those who have been killed by them and that he does not leave them behind, but helps them with all his strength.
 
 
 ---
